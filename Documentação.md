@@ -67,5 +67,19 @@ Este trecho de código estrutura a seção de contato do site, organizando os el
 
 Ao lado do mapa, há um card contendo três blocos de informação, cada um composto por um ícone ilustrativo e um texto correspondente: endereço, telefone e e-mail. A marcação distribui esses itens em uma grade simples (contact-grid), facilitando a aplicação de estilos de espaçamento, alinhamento e responsividade via CSS. Não há comportamento dinâmico — trata-se apenas da estrutura estática que exibe os dados de contato de forma clara e organizada.
 <br>
+<br>
+
+![9c180cca-7a10-45fa-832d-6d53fbf1e60c](https://github.com/user-attachments/assets/b92c1a96-3fce-491a-bf7d-d56dc1c8d40b)
+
+Este trecho define a estrutura do rodapé do site, organizado em três partes principais. A primeira reúne links institucionais, como Termos de Serviço, Política de Privacidade e acesso à seção “Sobre Horizonys”. Esses elementos são apresentados em texto simples e servem como navegação secundária.
+
+A segunda parte concentra os ícones de redes sociais, cada um envolvido por uma tag de link que direciona o usuário para os perfis oficiais da empresa. Os ícones são exibidos dentro de contêineres padronizados (footer-icon-placeholder yellow-box small-box), garantindo consistência visual e facilitando a aplicação de estilos no CSS.
+<br>Por fim, o rodapé inclui o espaço reservado para o logotipo (logo-placeholder footer-logo), exibindo a marca da Horizonys e finalizando a identidade visual da página. Toda a marcação mantém a organização semântica do footer e fornece uma base sólida para estilização, responsividade e expansão futura.
+<br>
+<br>
+![e0e6d10d-e0ab-4624-8525-808608ed24c7](https://github.com/user-attachments/assets/e85ba3cf-f51a-47f5-b731-eea6f344e9c4)
 <br> 
 <br>
+O código organiza um sistema completo de navegação entre slides. Ele começa identificando todos os elementos que fazem parte do carrossel e guarda qual deles está ativo no momento. A função central é responsável por trocar o slide visível: ela remove a classe que destaca o slide atual, calcula o próximo índice de forma que nunca ultrapasse os limites (permitindo que o carrossel seja circular) e aplica a classe ao novo slide.
+
+Além disso, o código procura todos os botões de avançar e voltar presentes na página e associa a cada um deles um evento de clique. Sempre que o usuário clica em um desses botões, a função de atualização é acionada, movendo o carrossel para frente ou para trás. Dessa forma, o sistema garante uma navegação fluida, contínua e sincronizada entre os slides.
