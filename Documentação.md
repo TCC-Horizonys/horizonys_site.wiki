@@ -63,4 +63,9 @@ O nome do cliente (reviewer-name), apresentado logo abaixo do texto.
 A marcação organiza todos os depoimentos dentro de um grid (reviews-grid), deixando o layout pronto para estilização via CSS (como alinhamento, espaçamento e responsividade). Não inclui JS — é apenas a estrutura sem interatividade, ideal para um layout fixo de testemunhos.
 
 <br>
+Este trecho de código estrutura a seção de contato do site, organizando os elementos em duas partes principais: o mapa e as informações de contato. O iframe incorpora o mapa do Google diretamente na página, servindo como referência visual da localização física da empresa.
+
+Ao lado do mapa, há um card contendo três blocos de informação, cada um composto por um ícone ilustrativo e um texto correspondente: endereço, telefone e e-mail. A marcação distribui esses itens em uma grade simples (contact-grid), facilitando a aplicação de estilos de espaçamento, alinhamento e responsividade via CSS. Não há comportamento dinâmico — trata-se apenas da estrutura estática que exibe os dados de contato de forma clara e organizada.
+<br>
+<br> 
 <br>
