@@ -1,4 +1,4 @@
-## Descrição do Código — Controle de Slides em JAVASCRIPT
+# Descrição do Código — Controle de Slides JAVASCRIPT
 <img width="870" height="664" alt="image" src="https://github.com/user-attachments/assets/1c1cd847-3fd8-4f2b-816e-b63a9861d2a0" />
 <br>
 <br>
@@ -6,7 +6,7 @@ Este script implementa um carrossel simples de slides usando JavaScript. Ele ide
 
 <br>
 
-### Como funciona:
+## Como funciona:
 
 <b>currentSlide</b> guarda o índice do slide atual. 
 
@@ -14,7 +14,7 @@ Este script implementa um carrossel simples de slides usando JavaScript. Ele ide
 
 <b>totalSlides</b> armazena o total de slides. 
 
-### A função updateSlide(newIndex): 
+## A função updateSlide(newIndex): 
 
 Remove a classe <b>active</b> do slide atual. 
 
@@ -22,7 +22,7 @@ Calcula qual será o próximo slide.
 
 Adiciona a classe <b>active</b> ao novo slide.
 
-### Os botões .next e .prev recebem um listener de clique:
+## Os botões .next e .prev recebem um listener de clique:
 
 <b>.next</b> avança para o próximo slide.
 
