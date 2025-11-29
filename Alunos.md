@@ -1,9 +1,5 @@
-Eric Oliveira Sampaio 
-<br>
-Gabriela Heckmann de Lilla Mollo
-<br>
-Jhennifer Camila Mesquita Ferreira 
-<br>
-Larissa Isabel do Prado Nascimento 
-<br>
-Maria Luiza Almeida Gonçalves 
+- Eric Oliveira Sampaio
+- Gabriela Heckmann de Lilla Mollo
+- Jhennifer Camila Mesquita Ferreira 
+- Larissa Isabel do Prado Nascimento 
+- Maria Luiza Almeida Gonçalves
