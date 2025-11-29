@@ -34,5 +34,3 @@
 -- Remove <b>margens e paddings</b> padrões dos navegadores.
 <br>
 -- Define <b>box-sizing: border-box</b> para facilitar cálculos de largura/altura.
-
-## 3. HTML — Ajustes Globais
